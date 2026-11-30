@@ -5,6 +5,8 @@
            content_item: @organisation.content_item.content_item_data %>
 <% end %>
 
+<% page_class "govuk-main-wrapper govuk-main-wrapper--auto-spacing" %>
+
 <%= render partial: 'meta', locals: { organisation: @organisation } %>
 <%= render partial: 'breadcrumb' %>
 <%= render "govuk_web_banners/recruitment_banner" %>
