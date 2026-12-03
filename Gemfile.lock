@@ -157,7 +157,6 @@ GEM
     date (3.6.0)
     debug_inspector (1.2.0)
     diff-lcs (1.6.2)
-    dig_rb (1.0.1)
     domain_name (0.7.20261117)
     drb (2.2.3)
     erb (6.0.7)
@@ -173,7 +172,6 @@ GEM
       json (>= 2)
     expgen (0.1.1)
       parslet
-    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-darwin)
@@ -188,9 +186,6 @@ GEM
       rest-client (~> 2.0)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    google-protobuf (4.36.2)
-      bigdecimal
-      rake (~> 13.3)
     google-protobuf (4.36.2-aarch64-linux-gnu)
       bigdecimal
       rake (~> 13.3)
@@ -263,10 +258,6 @@ GEM
     http-accept (1.7.0)
     http-cookie (1.1.6)
       domain_name (~> 0.5)
-    httparty (0.24.2)
-      csv
-      mini_mime (>= 1.0.0)
-      multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     i18n-coverage (0.2.0)
@@ -325,14 +316,11 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    mize (0.6.1)
     mocha (3.1.0)
       ruby2_keywords (>= 0.0.5)
     msgpack (1.8.7)
     multi_json (1.19.1)
     multi_test (1.1.0)
-    multi_xml (0.9.1)
-      bigdecimal (>= 3.1, < 5)
     net-imap (0.6.8)
       date
       net-protocol
@@ -566,15 +554,6 @@ GEM
       jsonpath (~> 1.0)
       rainbow (~> 3.1.1)
       string_pattern (~> 2.0)
-    pact_broker-client (1.78.0)
-      base64 (~> 0.2)
-      dig_rb (~> 1.0)
-      httparty (>= 0.21.0, < 1.0.0)
-      ostruct
-      rake (~> 13.0)
-      table_print (~> 1.5)
-      term-ansicolor (~> 1.7)
-      thor (>= 0.20, < 2.0)
     parallel (1.28.0)
     parser (3.3.11.1)
       ast (~> 2.4.1)
@@ -663,8 +642,6 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    readline (0.0.4)
-      reline
     regexp_parser (2.13.4)
     reline (0.7.0)
       io-console (~> 0.5)
@@ -743,9 +720,6 @@ GEM
     sanitize (7.0.2)
       crass (~> 1.0.8)
       nokogiri (>= 1.19.7)
-    sass-embedded (1.85.0)
-      google-protobuf (~> 4.29)
-      rake (>= 13)
     sass-embedded (1.85.0-aarch64-linux-gnu)
       google-protobuf (~> 4.29)
     sass-embedded (1.85.0-arm64-darwin)
@@ -783,13 +757,9 @@ GEM
     string_pattern (2.4.0)
       regexp_parser (~> 2.5, >= 2.5.0)
     strscan (3.1.8)
-    sync (0.5.0)
     sys-uname (1.5.1)
       ffi (~> 1.1)
       memoist3 (~> 1.0.0)
-    table_print (1.5.7)
-    term-ansicolor (1.11.3)
-      tins (~> 1)
     terminal-table (4.0.0)
       unicode-display_width (>= 1.1.1, < 4)
     terser (1.2.9)
@@ -797,11 +767,6 @@ GEM
     thor (1.5.0)
     timecop (0.9.11)
     timeout (0.6.1)
-    tins (1.54.0)
-      bigdecimal
-      mize (~> 0.6)
-      readline
-      sync
     tsort (0.2.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
@@ -856,7 +821,6 @@ DEPENDENCIES
   i18n-coverage
   mocha
   pact (~> 1.67)
-  pact_broker-client
   plek
   pry-byebug
   rack-utf8_sanitizer
