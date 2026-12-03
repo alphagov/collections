@@ -43,7 +43,6 @@ group :development, :test do
   gem "erb_lint"
   gem "govuk_test"
   gem "pact", "~> 1.67", require: false
-  gem "pact_broker-client"
   gem "pry-byebug"
   gem "rspec-rails"
   gem "rubocop-govuk"
