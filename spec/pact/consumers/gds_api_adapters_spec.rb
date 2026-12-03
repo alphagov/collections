@@ -1,9 +1,6 @@
 ENV["PACT_DO_NOT_TRACK"] = "true"
 
-require "pact/v2"
-require "pact/v2/rspec"
-require "pact/provider/rspec"
-
+require "pact/rspec"
 require "webmock/rspec"
 require "gds_api/test_helpers/search"
 
@@ -11,7 +8,7 @@ require_relative "../../../app/services/search_api_fields"
 require_relative "../../../spec/support/organisations_api_test_helper"
 require_relative "../../../spec/support/search_api_helpers"
 
-Pact::V2::Provider::ProviderStateConfiguration.include(
+Pact::Provider::ProviderStateConfiguration.include(
   WebMock::API,
   WebMock::Matchers,
   OrganisationsApiTestHelper,
@@ -20,7 +17,7 @@ Pact::V2::Provider::ProviderStateConfiguration.include(
   GdsApi::TestHelpers::Search,
 )
 
-RSpec.describe "Verify pacts from GDS API Adapter", :pact_v2 do
+RSpec.describe "Verify pacts from GDS API Adapter", :pact do
   http_pact_provider "Collections Organisation API", opts: {
     http_port: 9292,
     pact_uri: ENV["PACT_URI"],
