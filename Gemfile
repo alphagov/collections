@@ -27,7 +27,9 @@ group :test do
   gem "govuk_schemas"
   gem "i18n-coverage"
   gem "mocha"
+  gem "pact", "~> 2.0", require: false
   gem "rails-controller-testing"
+  gem "rspec", require: false
   gem "simplecov"
   gem "simplecov-rcov"
   gem "webmock", require: false
@@ -42,8 +44,6 @@ group :development, :test do
   gem "climate_control"
   gem "erb_lint"
   gem "govuk_test"
-  gem "pact", "~> 1.67", require: false
-  gem "pact_broker-client"
   gem "pry-byebug"
   gem "rspec-rails"
   gem "rubocop-govuk"
