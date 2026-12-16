@@ -14,8 +14,7 @@
 
 <%= render partial: "page_header", locals: { presented_taxon: presented_taxon } %>
 
-<% content_for :breadcrumbs do %>
-  <% beta_banner_message = capture do %>
+<% phase_banner_message = capture do %>
     <%= t("world_wide_taxons.test_banner") %>
     <a
       class="govuk-link"
@@ -26,11 +25,10 @@
     >
       <%= t("world_wide_taxons.take_the_survey") %>
     </a>
-  <% end %>
-  <%= render "govuk_publishing_components/components/phase_banner", {
-    message: beta_banner_message,
-    phase: "beta"
-  } %>
+<% end %>
+<% @phase_banner = { message: phase_banner_message, phase: "beta" } %>
+
+<% content_for :breadcrumbs do %>
   <%= render "govuk_publishing_components/components/breadcrumbs", {
     breadcrumbs: GovukPublishingComponents::AppHelpers::TaxonBreadcrumbs.new(@content_item).breadcrumbs,
     collapse_on_mobile: true,
