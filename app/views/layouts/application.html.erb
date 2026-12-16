@@ -33,6 +33,7 @@
     emergency_banner: render("govuk_web_banners/emergency_banner"),
     global_banner: render("govuk_web_banners/global_banner"),
     show_app_promo_banner: show_app_promo_banner?,
+    phase_banner: @phase_banner,
   } do %>
     <%= content_tag(:div, class: class_names("govuk-width-container" => !@full_width)) do %>
       <%= yield :back_link %>
