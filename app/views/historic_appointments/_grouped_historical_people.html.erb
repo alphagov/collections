@@ -14,7 +14,7 @@
     <ul class="govuk-list govuk-grid-row govuk-!-margin-bottom-0 historic-people-index__section-row">
       <% row.map(&:deep_symbolize_keys).each do |info| %>
         <% if include_images %>
-          <li class="govuk-grid-column-one-quarter">
+          <li class="govuk-grid-column-one-quarter govuk-!-margin-bottom-0">
             <%= render "govuk_publishing_components/components/image_card", {
               href: info[:href],
               image_src: image_path(info[:image_src]),
