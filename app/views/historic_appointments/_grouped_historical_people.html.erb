@@ -9,12 +9,12 @@
     <hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible">
   </div>
 </div>
-<div id="<%= "historical-people-#{heading.downcase.gsub(' ', '-')}" %>" role="list">
+<div id="<%= "historical-people-#{heading.downcase.gsub(' ', '-')}" %>">
   <% people.each_slice(4) do |row| %>
-    <div class="govuk-grid-row historic-people-index__section-row" role="presentation">
+    <ul class="govuk-list govuk-grid-row govuk-!-margin-bottom-0 historic-people-index__section-row">
       <% row.map(&:deep_symbolize_keys).each do |info| %>
         <% if include_images %>
-          <div role="listitem" class="govuk-grid-column-one-quarter">
+          <li class="govuk-grid-column-one-quarter">
             <%= render "govuk_publishing_components/components/image_card", {
               href: info[:href],
               image_src: image_path(info[:image_src]),
@@ -24,11 +24,11 @@
               extra_details: info[:service].map { |date| { text: date } },
               extra_details_no_indent: true
             } %>
-          </div>
+          </li>
         <% else %>
           <%= render partial: "historic_appointments/historical_person_without_image", locals: { info: info } %>
         <% end %>
       <% end %>
-    </div>
+    </ul>
   <% end %>
 </div>
