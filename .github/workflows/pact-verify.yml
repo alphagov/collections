@@ -9,11 +9,6 @@ name: Run Pact tests
 on:
   workflow_call:
     inputs:
-      # The commit / tag of this repo to test against
-      ref:
-        required: false
-        type: string
-        default: main
       # A GitHub Action artifact which contains the pact definition files
       # Publishing API calls this action to test new pacts against this
       # workflow
@@ -43,7 +38,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: alphagov/collections
-          ref: ${{ inputs.ref }}
       - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           bundler-cache: true
