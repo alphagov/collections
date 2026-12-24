@@ -1,9 +1,11 @@
-require "simplecov"
-require "simplecov-rcov"
-SimpleCov.start do
-  formatter SimpleCov::Formatter::RcovFormatter
-  enable_coverage :branch
-  minimum_coverage 95
+unless ARGV.any? { |arg| arg.include?("pact") }
+  require "simplecov"
+  require "simplecov-rcov"
+  SimpleCov.start do
+    formatter SimpleCov::Formatter::RcovFormatter
+    enable_coverage :branch
+    minimum_coverage 95
+  end
 end
 
 if ENV["USE_I18N_COVERAGE"]
