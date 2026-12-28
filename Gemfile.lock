@@ -94,7 +94,7 @@ GEM
     bigdecimal (4.1.4)
     binding_of_caller (2.0.0)
       debug_inspector (>= 1.2.0)
-    bootsnap (1.27.0)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     brakeman (8.1.0)
       racc
@@ -328,7 +328,7 @@ GEM
     mize (0.6.1)
     mocha (3.1.0)
       ruby2_keywords (>= 0.0.5)
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     multi_json (1.19.1)
     multi_test (1.1.0)
     multi_xml (0.9.1)
