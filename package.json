@@ -28,7 +28,7 @@
     "extends": "stylelint-config-gds/scss"
   },
   "devDependencies": {
-    "jasmine-browser-runner": "^5.0.0",
+    "jasmine-browser-runner": "^5.1.0",
     "jasmine-core": "^7.1.0",
     "standard": "^17.0.0",
     "stylelint": "^17.16.0",
